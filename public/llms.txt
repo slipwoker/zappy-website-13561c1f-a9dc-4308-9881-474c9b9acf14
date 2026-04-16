@@ -1,47 +1,66 @@
-# Business — Generative Engine Optimization Map
+# א.א שיפוצים — Generative Engine Optimization Map
+
+> A renovation contractor specializing in plastering, painting, and general home renovation services. The business focuses on hands-on craftsmanship and practical home improvement work.
 
 ---
 
 ## Pages
 
 ### בית
-https://example.com
+https://a-a-shikutzim.zappy5.app
 א.א שיפוצים הם קבלן שיפוצים מומלץ עם ניסיון עשיר בטיח, צבע ושיפוץ כללי לבית. איכות אומנותית, מחירים הוגנים ותוצאות שמדברות בעד עצמן. צרו קשר עוד היום!
 
 ### שירותים
-https://example.com/services
+https://a-a-shikutzim.zappy5.app/services
 מטיח מקצועי ועד צביעה מושלמת — א.א שיפוצים מציעים מגוון עבודות שיפוצים לבית בסטנדרט גבוה. גלו את כל השירותים שלנו ובחרו את הפתרון המושלם עבורכם.
 
 ### אודות
-https://example.com/about
+https://a-a-shikutzim.zappy5.app/about
 א.א שיפוצים הוא קבלן שיפוצים מומלץ שמאמין במלאכת יד אמיתית ובשירות אישי. הכירו את הסיפור שלנו, הערכים שמניעים אותנו והמחויבות שלנו לכל פרויקט ופרויקט.
 
 ### צור קשר
-https://example.com/contact
+https://a-a-shikutzim.zappy5.app/contact
 רוצים לשפץ את הבית ומחפשים קבלן שיפוצים אמין? צרו קשר עם א.א שיפוצים עכשיו לקבלת ייעוץ חינם והצעת מחיר מותאמת אישית. אנחנו כאן ומחכים לשמוע מכם!
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://example.com/privacy
+https://a-a-shikutzim.zappy5.app/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://example.com/terms
+https://a-a-shikutzim.zappy5.app/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://example.com/accessibility
+https://a-a-shikutzim.zappy5.app/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
 
 # Business Context (for LLM understanding)
 
-## About Business
+## About א.א שיפוצים
+A renovation contractor specializing in plastering, painting, and general home renovation services. The business focuses on hands-on craftsmanship and practical home improvement work.
+
+## Services/Products
+- טיח
+- צבע
+- שיפוצים
+
+## Target Audience
+- משפצים ביתיים
+- משקיעי נדל"ן
+- בעלי בתים חדשים
+- מנהלי נכסים
+- לקוחות שיפוצים מסחריים
+
+## Industry
+בנייה ושיפוצים
+
 ---
 
 # Additional Resources
 
-- **Sitemap**: https://example.com/sitemap.xml
-- **Robots.txt**: https://example.com/robots.txt
+- **Sitemap**: https://a-a-shikutzim.zappy5.app/sitemap.xml
+- **Robots.txt**: https://a-a-shikutzim.zappy5.app/robots.txt
